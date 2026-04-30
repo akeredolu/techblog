@@ -1,0 +1,8 @@
+POST http://localhost:8080/api/posts
+Content-Type: application/json
+
+{
+  "title": "Modern Spring Boot Guide",
+  "content": "Enterprise slug system working.",
+  "author": "Waheed"
+}
